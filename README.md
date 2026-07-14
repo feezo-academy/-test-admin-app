@@ -1,1 +1,1 @@
-# -test-admin-app
+# Academy App Test
